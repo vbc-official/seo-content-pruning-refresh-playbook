@@ -1,0 +1,17 @@
+{
+  "name": "seo-content-pruning-refresh-playbook",
+  "displayName": "Auditing Content Decay, Pruning Dead Pages, and Refreshing Winners (Đánh giá suy giảm nội dung, cắt tỉa trang chết và làm mới bài thắng thế)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/seo-content-pruning-refresh-playbook",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing Content Decay, Pruning Dead Pages, and Refreshing Winners | Đánh giá suy giảm nội dung, cắt tỉa trang chết và làm mới bài thắng thế - Phân tích hiệu suất organic lịch sử để",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply seo-content-pruning-refresh-playbook (Đánh giá suy giảm nội dung, cắt tỉa trang chết và làm mới bài thắng thế) to my current task",
+    "Validate inputs and checklist for seo-content-pruning-refresh-playbook"
+  ]
+}
